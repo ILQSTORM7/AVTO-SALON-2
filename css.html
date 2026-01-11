@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  font-family: Inter, system-ui, Arial, sans-serif;
+  background:#0d1117;
+  color:#fff;
+  line-height:1.4;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* Header */
+.header{
+  background: url('https://picsum.photos/id/1011/1600/700') center/cover no-repeat;
+  padding:36px 16px;
+  text-align:center;
+}
+.header h1{font-size:32px;margin-bottom:6px}
+.header p{color:rgba(255,255,255,0.85)}
+
+/* Kontener */
+.container{max-width:1100px;margin:0 auto;padding:20px}
+
+/* Bölmə başlıqları */
+.section-title{
+  font-size:20px;
+  margin:18px 0;
+  padding-left:10px;
+  border-left:4px solid #0af;
+  display:inline-block;
+}
+
+/* Kartları şəbəkə ilə düzənləmək */
+.cars{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(180px,1fr));
+  gap:14px;
+  margin-top:12px;
+}
+
+/* Hər bir maşın kartı */
+.car{
+  background:#0f1724;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 8px 24px rgba(2,6,23,0.6);
+  transition:transform .18s ease, box-shadow .18s ease;
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+}
+.car:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(2,6,23,0.7)}
+
+/* Şəkil */
+.car img{width:100%;height:140px;object-fit:cover;display:block}
+
+/* İç məzmun */
+.car .info{
+  padding:10px;
+  text-align:left;
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+.car .info h3{font-size:16px;margin:0}
+.car .info .maker{font-size:13px;color:rgba(255,255,255,0.7)}
+.car .price{font-weight:700;color:#10b981}
+
+/* Video xətti ayrıca görünüş üçün */
+.videos{
+  margin-top:22px;
+  display:grid;
+  grid-template-columns:1fr;
+  gap:18px;
+}
+.video-card{
+  background:#0f1724;
+  padding:12px;
+  border-radius:10px;
+  box-shadow:0 8px 22px rgba(2,6,23,0.6);
+}
+.video-card h4{margin:0 0 8px;font-size:16px}
+.video-card iframe{width:100%;height:280px;border:0;border-radius:8px}
+
+/* Kontakt / footer */
+.footer{
+  margin-top:26px;
+  padding:18px;
+  color:rgba(255,255,255,0.75);
+  text-align:center;
+  font-size:14px;
+}
+
+/* Responsive */
+@media (max-width:720px){
+  .header h1{font-size:24px}
+  .car img{height:120px}
+  .video-card iframe{height:200px}
+}
+    </style>
+</head>
+<body>
+   <div class="section-title">🚗 Maşınlar</div>
+  <div class="cars">
+    <div class="car">
+      <img src="https://i.imgur.com/LDV0iYe.jpeg" alt="BMW M5">
+      <div class="info">
+        <h3>BMW M5</h3>
+        <div class="maker">Yaradıb: BMW Group (Almaniya)</div>
+        <div class="price">$120,000</div>
+      </div>
+    </div>
+
+    <div class="car">
+      <img src="https://i.imgur.com/kYp7GUM.jpeg" alt="Mercedes AMG GT">
+      <div class="info">
+        <h3>Mercedes AMG GT</h3>
+        <div class="maker">Yaradıb: Mercedes-Benz (Almaniya)</div>
+        <div class="price">$150,000</div>
+      </div>
+    </div>
+
+    <div class="car">
+      <img src="https://i.imgur.com/2JxvtKq.jpeg" alt="Lamborghini Aventador">
+      <div class="info">
+        <h3>Lamborghini Aventador</h3>
+        <div class="maker">Yaradıb: Lamborghini (İtaliya)</div>
+        <div class="price">$420,000</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-title">🎥 Videolar</div>
+  <div class="videos">
+    <div class="video-card">
+      <h4>BMW M5 Video</h4>
+      <iframe src="https://www.youtube.com/embed/3Hcps225y7g" allowfullscreen></iframe>
+    </div>
+    <div class="video-card">
+      <h4>Lamborghini Aventador Video</h4>
+      <iframe src="https://www.youtube.com/embed/3aZ2gQ00D8o" allowfullscreen></iframe>
+    </div>
+</body>
+</html>
